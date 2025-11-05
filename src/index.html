@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - EGOSCHOOL</title>
+  <link rel="stylesheet" href="estilo.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+<div class="background-pattern"></div>
+
+<div class="login-container">
+  <div class="login-box">
+    <div class="logo">
+      <div class="logo-placeholder">
+
+      </div>
+      <h1>EGOSCHOOL</h1>
+      <p>APRENDIZAGEM SEM LIMITES</p>
+    </div>
+
+    <form class="login-form">
+      <div class="input-group">
+        <i class="fa-solid fa-user"></i>
+        <input type="text" placeholder="Nome de usuário" required>
+      </div>
+
+      <div class="input-group">
+        <i class="fa-solid fa-lock"></i>
+        <input type="password" placeholder="Senha" required>
+      </div>
+
+      <div class="input-group">
+        <i class="fa-solid fa-id-badge"></i>
+        <select required>
+          <option value="" disabled selected>Perfil</option>
+          <option value="aluno">Aluno</option>
+          <option value="professor">Professor</option>
+          <option value="admin">Administrador</option>
+        </select>
+        <a href="#" class="esqueci-perfil">Esqueci meu Perfil</a>
+      </div>
+
+      <button type="submit" class="btn-entrar">ENTRAR</button>
+
+      <div class="cadastro-link">
+        <p>Primeira acesso? <a href="#">Cadastre-se aqui</a></p>
+      </div>
+    </form>
+  </div>
+</div>
+</body>
+</html>
